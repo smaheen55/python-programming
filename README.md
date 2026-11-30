@@ -1,6 +1,6 @@
 # CodeAlpha Python Programming Internship Projects
 
-This repository contains two independent Python 3 projects developed for the **CodeAlpha Python Programming Internship**. Each project is organized in its own standalone folder with dedicated source modules, automated `unittest` suites, screenshots, and documentation.
+This repository contains two independent Python  projects developed for the **CodeAlpha Python Programming Internship**. Each project is organized in its own standalone folder with dedicated source modules, automated `unittest` suites, screenshots, and documentation.
 
 ## Projects
 
